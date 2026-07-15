@@ -1,9 +1,35 @@
+# Secrets
 .env
+.streamlit/secrets.toml
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
 .venv/
 venv/
-.streamlit/secrets.toml
-*.egg-info/
+
+# Generated / local demo artifacts
 sample_data/*.pdf
+
+# Test / type / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
 .DS_Store
+Thumbs.db
+*.log
